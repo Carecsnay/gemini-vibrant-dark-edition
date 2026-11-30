@@ -7,10 +7,17 @@
       "type": "#fb71f4",
       "interface": "#fb71f4",
       "namespace": "#fb71f4",
-      "comment": "#22ff66"
+      "comment": "#22ff66",
+      "tree.indentGuidesStroke": "#ffffff",
+      "tree.inactiveIndentGuidesStroke": "#ffffff"
     }
   },
   "workbench.colorCustomizations": {
+    "titleBar.activeBackground": "#111111",
+    "titleBar.inactiveBackground": "#111111",
+    "titleBar.activeForeground": "#ffffff",
+    "titleBar.inactiveForeground": "#9ca3af",
+    "titleBar.border": "#111111",
     "editor.background": "#111111",
     "sideBar.background": "#111111",
     "sideBarSectionHeader.background": "#111111",
