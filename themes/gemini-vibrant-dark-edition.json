@@ -1,0 +1,87 @@
+{
+  "name": "Gemini Vibrant Dark Edition",
+  "type": "dark",
+  "semanticHighlighting": true,
+  "colors": {
+    "editor.background": "#111111",
+    "editor.foreground": "#ffffff",
+    "sideBar.background": "#111111",
+    "sideBar.foreground": "#cccccc",
+    "sideBarSectionHeader.background": "#111111",
+    "activityBar.background": "#111111",
+    "activityBar.foreground": "#ffffff",
+    "tab.activeBackground": "#1a1a1a",
+    "tab.inactiveBackground": "#111111",
+    "editorGroupHeader.tabsBackground": "#111111",
+    "statusBar.background": "#111111",
+    "terminal.background": "#111111",
+    "editorLineNumber.foreground": "#555555",
+    "editorLineNumber.activeForeground": "#ffffff",
+    "editor.selectionBackground": "#264f78",
+    "gitDecoration.modifiedResourceForeground": "#ffd60a",
+    "gitDecoration.untrackedResourceForeground": "#7ed71e",
+    "gitDecoration.addedResourceForeground": "#7ed71e"
+  },
+  "semanticTokenColors": {
+    "property": "#fb71f4",
+    "property.declaration": "#fb71f4",
+    "variable.defaultLibrary": "#ff5e16"
+  },
+  "tokenColors": [
+    {
+      "scope": ["comment", "punctuation.definition.comment"],
+      "settings": {
+        "foreground": "#6a737d",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": ["string", "punctuation.definition.string"],
+      "settings": {
+        "foreground": "#7ed71e"
+      }
+    },
+    {
+      "scope": ["keyword", "storage.type", "storage.modifier"],
+      "settings": {
+        "foreground": "#7372fe"
+      }
+    },
+    {
+      "scope": ["constant.numeric"],
+      "settings": {
+        "foreground": "#9c170b"
+      }
+    },
+    {
+      "scope": ["constant.language.boolean", "constant.language.null", "constant.language.undefined"],
+      "settings": {
+        "foreground": "#fb71f4"
+      }
+    },
+    {
+      "scope": ["entity.other.attribute-name", "meta.object-literal.key"],
+      "settings": {
+        "foreground": "#fb71f4"
+      }
+    },
+    {
+      "scope": ["support.type.object.console"],
+      "settings": {
+        "foreground": "#ff5e16"
+      }
+    },
+    {
+      "scope": ["support.class.component", "entity.name.tag"],
+      "settings": {
+        "foreground": "#3186ff"
+      }
+    },
+    {
+      "scope": ["variable.other.readwrite", "variable.other.object", "entity.name.function"],
+      "settings": {
+        "foreground": "#ffffff"
+      }
+    }
+  ]
+}

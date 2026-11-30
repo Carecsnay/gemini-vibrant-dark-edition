@@ -1,0 +1,36 @@
+{
+  "name": "gemini-vibrant-dark-edition",
+  "displayName": "Gemini Vibrant Dark Edition",
+  "description": "High-contrast dark theme inspired by Gemini's code interface with a deep #111111 background and vibrant neon syntax colors.",
+  "version": "1.0.0",
+  "publisher": "BrunoBenicio",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Carecsnay/gemini-vibrant-dark-edition.git"
+  },
+  "icon": "icon.jpg",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "gemini",
+    "vibrant",
+    "dark",
+    "black",
+    "high-contrast",
+    "minimal",
+    "theme"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Gemini Vibrant Dark Edition",
+        "uiTheme": "vs-dark",
+        "path": "./themes/gemini-vibrant-dark-edition.json"
+      }
+    ]
+  }
+}
