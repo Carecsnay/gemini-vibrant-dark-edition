@@ -4,9 +4,9 @@
   "semanticHighlighting": true,
   "colors": {
     "editor.background": "#111111",
-    "editor.selectionBackground": "#ff2a2a55",
-    "editor.inactiveSelectionBackground": "#ff2a2a33",
-    "editor.selectionHighlightBackground": "#ff2a2a29",
+    "editor.selectionBackground": "#ff1e4255",
+    "editor.inactiveSelectionBackground": "#ff1e4233",
+    "editor.selectionHighlightBackground": "#ff1e4229",
     "sideBar.background": "#111111",
     "sideBarSectionHeader.background": "#111111",
     "activityBar.background": "#111111",
@@ -29,9 +29,9 @@
     "panel.border": "#ffffff33",
     "tree.indentGuidesStroke": "#ffffff4d",
     "tree.inactiveIndentGuidesStroke": "#ffffff33",
-    "list.activeSelectionBackground": "#ff2a2a55",
+    "list.activeSelectionBackground": "#ff1e4255",
     "list.activeSelectionForeground": "#ffffff",
-    "list.inactiveSelectionBackground": "#ff2a2a33",
+    "list.inactiveSelectionBackground": "#ff1e4233",
     "list.inactiveSelectionForeground": "#ffffff",
     "list.hoverBackground": "#ffffff12",
     "gitDecoration.modifiedResourceForeground": "#ffd60a",
@@ -80,7 +80,7 @@
       "name": "Numbers",
       "scope": ["constant.numeric"],
       "settings": {
-        "foreground": "#9c170b"
+        "foreground": "#ff3b5c"
       }
     },
     {
